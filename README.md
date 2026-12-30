@@ -1,34 +1,32 @@
-# Home Automation System 🏠
+# Home Automation System
 
-An academic smart-home prototype focused on household automation, centralized control, and system monitoring. This repository preserves the project documentation, presentation, and packaged implementation.
+An academic smart-home project exploring household automation, centralized control, and system monitoring.
 
-## 🎯 Project Overview
+## Overview
 
-The project explores the design of a home automation system that brings household control and monitoring functions together in one system. The repository is currently organized as a **project archive** rather than as an unpacked source tree.
+The project brings household control and monitoring concepts together in a single smart-home system. This repository preserves the project deliverables as an archive, including the packaged implementation, written documentation, and presentation.
 
-## 📦 Repository Contents
+## Repository contents
 
-- `Home automation system.docx` — detailed project documentation.
-- `Home automation system.pptx` — project presentation.
-- `Home automation system.zip` — packaged implementation/source files.
+| File | Description |
+|---|---|
+| `Home automation system.zip` | Packaged implementation and project files |
+| `Home automation system.docx` | Detailed project documentation |
+| `Home automation system.pptx` | Project presentation |
 
-## 🚀 How to Use the Project
+## Access the project
 
-1. Download `Home automation system.zip`.
-2. Extract the archive locally.
-3. Follow the setup, architecture, and operation instructions in `Home automation system.docx`.
-4. Use the extracted implementation files for development or demonstration.
+1. Download `Home automation system.zip` from this repository.
+2. Extract the archive on your computer.
+3. Refer to the DOCX documentation for the system design, setup, and operation details.
+4. Use the extracted files for development or demonstration.
 
-The ZIP is intentionally retained as the packaged project deliverable. It is not itself a substitute for an unpacked source directory.
+The source files are retained in the ZIP archive rather than duplicated as an unpacked directory in this repository.
 
-## 📚 Documentation
+## Project status
 
-The DOCX contains the detailed project write-up, while the PPTX provides a presentation-friendly summary. Together with the ZIP archive, they preserve the main deliverables of the academic project.
+Completed academic project, preserved as a submission and demonstration archive.
 
-## 📌 Project Status
+## Author
 
-Completed academic/prototype project preserved as a submission archive.
-
-## 👤 Author
-
-**Afif Faour** — https://github.com/AfifFaour
+**Afif Faour** · [GitHub](https://github.com/AfifFaour)
